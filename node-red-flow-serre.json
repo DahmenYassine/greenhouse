@@ -1,0 +1,812 @@
+[
+    {
+        "id": "d540c547c60e569d",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "e70e68bb8af31b8e",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "853222030919be7c",
+        "type": "ui_tab",
+        "name": "Capteurs ",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "9875c550e5117622",
+        "type": "ui_tab",
+        "name": "Actionneurs ",
+        "icon": "fa-cogs",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "5e8dd6fbd32bcf09",
+        "type": "ui_tab",
+        "name": "Alertes ",
+        "icon": "fa-exclamation-triangle",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "1ae0c076d47793c0",
+        "type": "ui_group",
+        "name": "Mesures Capteurs",
+        "tab": "853222030919be7c",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "d567554a893de824",
+        "type": "ui_group",
+        "name": "Historique Température",
+        "tab": "853222030919be7c",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "2a54e42dd9cd5e77",
+        "type": "ui_group",
+        "name": "États Actionneurs",
+        "tab": "9875c550e5117622",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "90d0faf44430fdf8",
+        "type": "ui_group",
+        "name": "Alertes Système",
+        "tab": "5e8dd6fbd32bcf09",
+        "order": 1,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "4c7650edb88b2f16",
+        "type": "ui_group",
+        "name": "Journal des Alertes",
+        "tab": "5e8dd6fbd32bcf09",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "16c92df2908080e6",
+        "type": "mqtt-broker",
+        "name": "Broker Mosquitto Local",
+        "broker": "localhost",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "0c112157791150fd",
+        "type": "mqtt in",
+        "z": "d540c547c60e569d",
+        "name": "📡 Capteurs Serre (sensors/#)",
+        "topic": "greenhouse/sensors/#",
+        "qos": "0",
+        "datatype": "utf8",
+        "broker": "16c92df2908080e6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 290,
+        "y": 180,
+        "wires": [
+            [
+                "d6ab47a591f02585"
+            ]
+        ]
+    },
+    {
+        "id": "d6ab47a591f02585",
+        "type": "json",
+        "z": "d540c547c60e569d",
+        "name": "JSON Parser Capteurs",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 600,
+        "y": 180,
+        "wires": [
+            [
+                "f2c53a70c4955024",
+                "bb20efa8cda9089d",
+                "189dc03ad5e516ec",
+                "1439d0cc9a7d722e"
+            ]
+        ]
+    },
+    {
+        "id": "f2c53a70c4955024",
+        "type": "function",
+        "z": "d540c547c60e569d",
+        "name": "🌡️ Extraire Température Sol",
+        "func": "// EXTRACTION TEMPÉRATURE SOL\n// Ne laisse passer QUE les messages temp_soil\n// et extrait la valeur numérique pour la jauge.\n\nif (msg.topic.includes('temp_soil')) {\n    msg.payload = msg.payload.value;\n    msg.topic = 'Température Sol';\n    return msg;\n}\n\n// Autre capteur → bloquer le message\nreturn null;\n\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 860,
+        "y": 220,
+        "wires": [
+            [
+                "64d9a43f2cf90192",
+                "52559da7e1a214fe"
+            ]
+        ]
+    },
+    {
+        "id": "bb20efa8cda9089d",
+        "type": "function",
+        "z": "d540c547c60e569d",
+        "name": "💧 Extraire Humidité",
+        "func": "if (msg.topic.includes('humidity')) {\n    msg.payload = msg.payload.value;\n    msg.topic = 'Humidité Air';\n    return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 160,
+        "wires": [
+            [
+                "4af28891b696e2cc"
+            ]
+        ]
+    },
+    {
+        "id": "189dc03ad5e516ec",
+        "type": "function",
+        "z": "d540c547c60e569d",
+        "name": "☀️ Extraire Luminosité",
+        "func": "if (msg.topic.includes('light')) {\n    msg.payload = msg.payload.value;\n    msg.topic = 'Luminosité';\n    return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 320,
+        "wires": [
+            [
+                "ebb91402398088eb"
+            ]
+        ]
+    },
+    {
+        "id": "1439d0cc9a7d722e",
+        "type": "function",
+        "z": "d540c547c60e569d",
+        "name": "🚰 Extraire Niveau Eau",
+        "func": "if (msg.topic.includes('water')) {\n    msg.payload = msg.payload.value;\n    msg.topic = 'Niveau Eau';\n    return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 850,
+        "y": 100,
+        "wires": [
+            [
+                "ff5d9a8ca29869d2"
+            ]
+        ]
+    },
+    {
+        "id": "64d9a43f2cf90192",
+        "type": "ui_gauge",
+        "z": "d540c547c60e569d",
+        "name": "",
+        "group": "1ae0c076d47793c0",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge 🌡️ Température Sol",
+        "label": "°C",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "40",
+        "colors": [
+            "#001eb3",
+            "#26e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 1160,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "4af28891b696e2cc",
+        "type": "ui_gauge",
+        "z": "d540c547c60e569d",
+        "name": "",
+        "group": "1ae0c076d47793c0",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge 💧 Humidité Air",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#ff0000",
+            "#00e604",
+            "#3abacb"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 1140,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "ebb91402398088eb",
+        "type": "ui_gauge",
+        "z": "d540c547c60e569d",
+        "name": "",
+        "group": "1ae0c076d47793c0",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge ☀️ Luminosité",
+        "label": "lux",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "1000",
+        "colors": [
+            "#b35f00",
+            "#e6e600",
+            "#52cb3a"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 1140,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "ff5d9a8ca29869d2",
+        "type": "ui_gauge",
+        "z": "d540c547c60e569d",
+        "name": "",
+        "group": "1ae0c076d47793c0",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge 🚰 Niveau Eau",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#b30000",
+            "#e68600",
+            "#3ac1cb"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 1160,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "52559da7e1a214fe",
+        "type": "ui_chart",
+        "z": "d540c547c60e569d",
+        "name": "",
+        "group": "d567554a893de824",
+        "order": 0,
+        "width": "12",
+        "height": "5",
+        "label": "Historique Température Sol (°C)",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "4O",
+        "removeOlder": "20",
+        "removeOlderPoints": "20",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1170,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f9ea6b0a821547c2",
+        "type": "mqtt in",
+        "z": "d540c547c60e569d",
+        "name": "📡 États Actionneurs (+/state)",
+        "topic": "greenhouse/actuators/+/state",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "16c92df2908080e6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 680,
+        "y": 400,
+        "wires": [
+            [
+                "caa70deded6c3e6e"
+            ]
+        ]
+    },
+    {
+        "id": "caa70deded6c3e6e",
+        "type": "json",
+        "z": "d540c547c60e569d",
+        "name": " JSON Parser Actionneurs",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 1030,
+        "y": 400,
+        "wires": [
+            [
+                "ea1a28e15f0ab974",
+                "4b064c451c6ad6f5"
+            ]
+        ]
+    },
+    {
+        "id": "ea1a28e15f0ab974",
+        "type": "function",
+        "z": "d540c547c60e569d",
+        "name": "💧 Extraire État Irrigation",
+        "func": "// EXTRACTION ÉTAT IRRIGATION\n// Convertit l'état ON/OFF en booléen true/false\n// pour piloter la LED du dashboard.\n\nif (msg.topic.includes('irrigation')) {\n    var state;\n    if (typeof msg.payload === 'object' && msg.payload.state) {\n        state = msg.payload.state;    // Format JSON\n    } else {\n        state = String(msg.payload).toUpperCase();  // Format texte\n    }\n    msg.payload = (state === 'ON') ? true : false;\n    msg.topic = 'Irrigation';\n    return msg;\n}\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1290,
+        "y": 400,
+        "wires": [
+            [
+                "0d9e7b404a72c68c",
+                "a5d20b483be04501"
+            ]
+        ]
+    },
+    {
+        "id": "4b064c451c6ad6f5",
+        "type": "function",
+        "z": "d540c547c60e569d",
+        "name": "💡 Extraire État Éclairage",
+        "func": "// EXTRACTION ÉTAT ÉCLAIRAGE\n// Convertit ON/OFF en true/false pour la LED\n\nif (msg.topic.includes('lighting')) {\n    var state;\n    if (typeof msg.payload === 'object' && msg.payload.state) {\n        state = msg.payload.state;    // Format JSON\n    } else {\n        state = String(msg.payload).toUpperCase();  // Format texte\n    }\n    msg.payload = (state === 'ON') ? true : false;\n    msg.topic = 'Éclairage';\n    return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1290,
+        "y": 480,
+        "wires": [
+            [
+                "afad3c15fce418bb",
+                "562480719efa71e0"
+            ]
+        ]
+    },
+    {
+        "id": "0d9e7b404a72c68c",
+        "type": "ui_led",
+        "z": "d540c547c60e569d",
+        "order": 0,
+        "group": "2a54e42dd9cd5e77",
+        "width": "3",
+        "height": "1",
+        "label": "💧 Irrigation",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#ff0000",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "Irrigation",
+        "x": 1520,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "afad3c15fce418bb",
+        "type": "ui_led",
+        "z": "d540c547c60e569d",
+        "order": 1,
+        "group": "2a54e42dd9cd5e77",
+        "width": "3",
+        "height": "1",
+        "label": "💡 Éclairage",
+        "labelPlacement": "left",
+        "labelAlignment": "left",
+        "colorForValue": [
+            {
+                "color": "#ff0000",
+                "value": "false",
+                "valueType": "bool"
+            },
+            {
+                "color": "#008000",
+                "value": "true",
+                "valueType": "bool"
+            }
+        ],
+        "allowColorForValueInMessage": false,
+        "shape": "circle",
+        "showGlow": true,
+        "name": "Éclairage",
+        "x": 1560,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "a5d20b483be04501",
+        "type": "ui_text",
+        "z": "d540c547c60e569d",
+        "group": "2a54e42dd9cd5e77",
+        "order": 3,
+        "width": "3",
+        "height": "1",
+        "name": "Irrigation ",
+        "label": " État : ",
+        "format": "{{msg.payload ? 'ACTIVÉE ✅' : 'DÉSACTIVÉE 🔴'}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1540,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "562480719efa71e0",
+        "type": "ui_text",
+        "z": "d540c547c60e569d",
+        "group": "2a54e42dd9cd5e77",
+        "order": 2,
+        "width": "3",
+        "height": "1",
+        "name": "Éclairage",
+        "label": " État :",
+        "format": " {{msg.payload ? 'ALLUMÉ ✅' : 'ÉTEINT 🔴'}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1580,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "2d1ad221e791f09c",
+        "type": "mqtt in",
+        "z": "d540c547c60e569d",
+        "name": "🚨 Alertes Serre (alerts)",
+        "topic": "greenhouse/alerts",
+        "qos": "1",
+        "datatype": "auto-detect",
+        "broker": "16c92df2908080e6",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 750,
+        "y": 640,
+        "wires": [
+            [
+                "4298a351451fa358"
+            ]
+        ]
+    },
+    {
+        "id": "4298a351451fa358",
+        "type": "json",
+        "z": "d540c547c60e569d",
+        "name": "JSON Parser Alertes",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 1040,
+        "y": 640,
+        "wires": [
+            [
+                "b0df321fd5943781"
+            ]
+        ]
+    },
+    {
+        "id": "b0df321fd5943781",
+        "type": "function",
+        "z": "d540c547c60e569d",
+        "name": "🔥 Formater Alerte",
+        "func": "// FORMATAGE DES ALERTES\n// Sortie 1 : notification popup + texte affiché\n// Sortie 2 : journal (historique scrollable)\n\nvar alert = msg.payload;\n\n// Icône selon le niveau d'alerte\nvar icon = '⚠️';\nif (alert.level === 'CRITICAL') icon = '🔥🔥🔥';\nelse if (alert.level === 'WARNING') icon = '⚠️';\n\n// Horodatage lisible\nvar timestamp = '';\ntry {\n    var d = new Date(alert.timestamp);\n    timestamp = d.toLocaleTimeString('fr-FR');\n} catch (e) { timestamp = alert.timestamp || 'N/A'; }\n\n// Message 1 : notification popup\nvar msg1 = {\n    payload: icon + ' [' + alert.level + '] ' + alert.message,\n    topic: 'Alerte Serre'\n};\n\n// Message 2 : ligne de journal\nvar msg2 = {\n    payload: timestamp + ' | ' + icon + ' '\n        + alert.level + ' : ' + alert.message\n};\n\nreturn [msg1, msg2];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1310,
+        "y": 640,
+        "wires": [
+            [
+                "5e410e6fb01a0233",
+                "8b362aef8afbcdc1"
+            ],
+            [
+                "158cad4dcea6ff6c"
+            ]
+        ]
+    },
+    {
+        "id": "5e410e6fb01a0233",
+        "type": "ui_toast",
+        "z": "d540c547c60e569d",
+        "position": "top right",
+        "displayTime": "5",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 0,
+        "ok": "OK",
+        "cancel": "",
+        "raw": false,
+        "className": "",
+        "topic": "",
+        "name": "🔔 Notification Alerte",
+        "x": 1540,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "8b362aef8afbcdc1",
+        "type": "ui_text",
+        "z": "d540c547c60e569d",
+        "group": "90d0faf44430fdf8",
+        "order": 0,
+        "width": "12",
+        "height": "2",
+        "name": "",
+        "label": "🚨 Dernière Alerte :",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1560,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "158cad4dcea6ff6c",
+        "type": "ui_template",
+        "z": "d540c547c60e569d",
+        "group": "4c7650edb88b2f16",
+        "name": "",
+        "order": 0,
+        "width": "12",
+        "height": "6",
+        "format": "<div style=\"font-family: Courier New, monospace; font-size: 13px;\n  background: #1a1a2e; color: #e0e0e0; padding: 12px;\n  border-radius: 6px; max-height: 250px; overflow-y: auto;\">\n  <div style=\"color: #888; margin-bottom: 8px;\">\n    ── Journal des Alertes ──</div>\n  <div ng-repeat=\"entry in entries track by $index\"\n    style=\"padding: 3px 0; border-bottom: 1px solid #2a2a3e;\">\n {{entry}}</div>\n  <div ng-if=\"!entries.length\"\n    style=\"color: #666; font-style: italic;\">\n    En attente d'alertes...</div>\n</div>\n\n<script>\n(function(scope) {\n    if (!scope.entries) scope.entries = [];\n    scope.$watch(\"msg\", function(msg) {\n        if (msg && msg.payload) {\n            scope.entries.unshift(msg.payload);\n            if (scope.entries.length > 50) scope.entries.pop();\n        }\n    });\n})(scope);\n</script>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1520,
+        "y": 740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a56a3d15ebd2135e",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-contrib-ui-led": "0.4.11"
+        }
+    }
+]
