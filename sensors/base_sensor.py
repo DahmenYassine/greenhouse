@@ -5,7 +5,7 @@ import time
 from datetime import datetime
 import paho.mqtt.client as mqtt
 
-from greenhouse.config import (
+from config import (
     BROKER_HOST,
     BROKER_PORT,
     BROKER_KEEPALIVE,

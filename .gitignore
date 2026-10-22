@@ -1,1 +1,6 @@
 /__pycache__
+/nodered/.npm
+/nodered/.config.*
+/nodered/node_modules
+/nodered/lib
+/sensors/__pycache__

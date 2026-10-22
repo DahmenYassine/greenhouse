@@ -15117,3 +15117,85 @@
 2026-10-16 18:59:10,983 [INFO] 🚰 Niveau eau: 40.0%
 2026-10-16 18:59:11,083 [INFO] 💧 Humidité: 35.0%
 2026-10-16 18:59:11,182 [INFO] 🌡️ Température sol: 17.0°C
+2026-10-22 17:27:55,742 [INFO] 🧠 Contrôleur initialisé
+2026-10-22 17:27:55,755 [INFO] 🚀 Contrôleur démarré
+2026-10-22 17:27:55,755 [INFO] ✅ Contrôleur connecté au broker
+2026-10-22 17:27:55,756 [INFO] 📡 Abonné à tous les capteurs
+2026-10-22 17:27:55,756 [INFO] 📡 Abonné aux états actionneurs
+2026-10-22 17:27:55,757 [INFO] 💧 État irrigation: OFF
+2026-10-22 17:27:55,759 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:27:55,760 [INFO] 💡 État éclairage: OFF
+2026-10-22 17:27:55,762 [INFO] ☀️ Luminosité: 393.0 lux
+2026-10-22 17:28:00,754 [INFO] 🌡️ Température sol: 24.0°C
+2026-10-22 17:28:01,763 [INFO] ☀️ Luminosité: 890.0 lux
+2026-10-22 17:28:02,754 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:28:02,755 [INFO] 📤 Commande envoyée: irrigation → ON
+2026-10-22 17:28:02,755 [WARNING] 🚨 Irrigation ON (humidité=35.0% < 40%)
+2026-10-22 17:28:03,757 [INFO] 💧 État irrigation: ON
+2026-10-22 17:28:05,755 [INFO] 🌡️ Température sol: 23.0°C
+2026-10-22 17:28:05,759 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:28:07,764 [INFO] ☀️ Luminosité: 801.0 lux
+2026-10-22 17:28:09,756 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:28:10,757 [INFO] 🌡️ Température sol: 29.0°C
+2026-10-22 17:28:13,770 [INFO] ☀️ Luminosité: 571.0 lux
+2026-10-22 17:28:15,758 [INFO] 🌡️ Température sol: 25.0°C
+2026-10-22 17:28:15,760 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:28:16,757 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:28:19,777 [INFO] ☀️ Luminosité: 812.0 lux
+2026-10-22 17:28:20,759 [INFO] 🌡️ Température sol: 33.0°C
+2026-10-22 17:28:20,760 [CRITICAL] 🔥 ALERTE CRITIQUE: 33.0°C > 32°C
+2026-10-22 17:28:23,758 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:28:23,758 [CRITICAL] 🔥 ALERTE CRITIQUE: 33.0°C > 32°C
+2026-10-22 17:28:25,761 [INFO] 🌡️ Température sol: 16.0°C
+2026-10-22 17:28:25,761 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:28:25,778 [INFO] ☀️ Luminosité: 737.0 lux
+2026-10-22 17:28:30,759 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:28:30,762 [INFO] 🌡️ Température sol: 29.0°C
+2026-10-22 17:28:31,778 [INFO] ☀️ Luminosité: 14.0 lux
+2026-10-22 17:28:31,779 [INFO] 📤 Commande envoyée: lighting → ON
+2026-10-22 17:28:31,779 [WARNING] 💡 Éclairage ON (lux=14.0 < 300)
+2026-10-22 17:28:31,780 [INFO] 💡 État éclairage: ON
+2026-10-22 17:28:35,762 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:28:35,763 [INFO] 🌡️ Température sol: 27.0°C
+2026-10-22 17:28:37,760 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:28:37,779 [INFO] ☀️ Luminosité: 71.0 lux
+2026-10-22 17:28:40,764 [INFO] 🌡️ Température sol: 23.0°C
+2026-10-22 17:28:43,780 [INFO] ☀️ Luminosité: 112.0 lux
+2026-10-22 17:28:44,761 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:28:45,764 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:28:45,764 [INFO] 🌡️ Température sol: 26.0°C
+2026-10-22 17:28:49,782 [INFO] ☀️ Luminosité: 330.0 lux
+2026-10-22 17:28:49,782 [INFO] 📤 Commande envoyée: lighting → OFF
+2026-10-22 17:28:49,783 [INFO] 🌑 Éclairage OFF
+2026-10-22 17:28:49,785 [INFO] 💡 État éclairage: OFF
+2026-10-22 17:28:50,765 [INFO] 🌡️ Température sol: 30.0°C
+2026-10-22 17:28:51,762 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:28:55,765 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:28:55,766 [INFO] 🌡️ Température sol: 27.0°C
+2026-10-22 17:28:55,783 [INFO] ☀️ Luminosité: 244.0 lux
+2026-10-22 17:28:55,783 [INFO] 📤 Commande envoyée: lighting → ON
+2026-10-22 17:28:55,784 [WARNING] 💡 Éclairage ON (lux=244.0 < 300)
+2026-10-22 17:28:55,786 [INFO] 💡 État éclairage: ON
+2026-10-22 17:28:58,763 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:29:00,767 [INFO] 🌡️ Température sol: 27.0°C
+2026-10-22 17:29:01,785 [INFO] ☀️ Luminosité: 743.0 lux
+2026-10-22 17:29:01,785 [INFO] 📤 Commande envoyée: lighting → OFF
+2026-10-22 17:29:01,786 [INFO] 🌑 Éclairage OFF
+2026-10-22 17:29:01,788 [INFO] 💡 État éclairage: OFF
+2026-10-22 17:29:05,765 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:29:05,766 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:29:05,768 [INFO] 🌡️ Température sol: 18.0°C
+2026-10-22 17:29:07,786 [INFO] ☀️ Luminosité: 154.0 lux
+2026-10-22 17:29:07,786 [INFO] 📤 Commande envoyée: lighting → ON
+2026-10-22 17:29:07,787 [WARNING] 💡 Éclairage ON (lux=154.0 < 300)
+2026-10-22 17:29:07,788 [INFO] 💡 État éclairage: ON
+2026-10-22 17:29:10,769 [INFO] 🌡️ Température sol: 18.0°C
+2026-10-22 17:29:12,765 [INFO] 💧 Humidité: 35.0%
+2026-10-22 17:29:13,786 [INFO] ☀️ Luminosité: 233.0 lux
+2026-10-22 17:29:15,767 [INFO] 🚰 Niveau eau: 40.0%
+2026-10-22 17:29:15,770 [INFO] 🌡️ Température sol: 21.0°C
+2026-10-22 17:29:19,788 [INFO] ☀️ Luminosité: 457.0 lux
+2026-10-22 17:29:19,788 [INFO] 📤 Commande envoyée: lighting → OFF
+2026-10-22 17:29:19,789 [INFO] 🌑 Éclairage OFF
+2026-10-22 17:29:19,792 [INFO] 💡 État éclairage: OFF
+2026-10-22 17:29:20,771 [INFO] 🌡️ Température sol: 24.0°C

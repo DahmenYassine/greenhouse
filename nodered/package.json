@@ -1,0 +1,9 @@
+{
+  "name": "greenhouse-nodered",
+  "version": "1.0.0",
+  "description": "Preconfigured Node-RED dashboard for the greenhouse project",
+  "dependencies": {
+    "node-red-dashboard": "3.6.6",
+    "node-red-contrib-ui-led": "0.4.11"
+  }
+}

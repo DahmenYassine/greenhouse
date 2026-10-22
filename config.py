@@ -9,8 +9,10 @@ Toutes les constantes du projet doivent être définies ici.
 # MQTT BROKER
 # ==========================================================
 
-BROKER_HOST = "localhost" # au lieu de "test.mosquitto.org"
-BROKER_PORT = 1883
+import os
+
+BROKER_HOST = os.getenv("MQTT_BROKER", "localhost")
+BROKER_PORT = int(os.getenv("MQTT_PORT", "1883"))
 BROKER_KEEPALIVE = 60
 
 # QoS
